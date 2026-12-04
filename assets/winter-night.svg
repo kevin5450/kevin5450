@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+  <title id="title">Hi, I'm Kevin — A quiet winter night</title>
+  <desc id="desc">A pixel winter landscape with a snowy cabin, a Christmas tree, a small cat, and warm golden lights under a navy sky.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0c1429"/><stop offset="1" stop-color="#253958"/></linearGradient>
+    <g id="pine" shape-rendering="crispEdges"><path fill="#132e3a" d="M-4 0h8v12h8v12h8v12h8v12H12v12h24v12H6v20H-6V72h-30V60h24V48h-16V36h8V24h8V12h8Z"/><path fill="#557784" d="M-4 0h8v12h8v8H-12v-8h8Zm-16 36h40v6h-40Zm-8 24h56v6h-56Z"/></g>
+    <g id="star"><path fill="#e8c98c" d="M0-5h2v4h4v2H2v4H0V1h-4v-2h4Z"/></g>
+  </defs>
+  <rect width="1200" height="440" rx="16" fill="url(#sky)"/>
+  <g opacity=".75"><use href="#star" x="65" y="60"/><use href="#star" x="430" y="44"/><use href="#star" x="626" y="88"/><use href="#star" x="850" y="38"/><use href="#star" x="1150" y="102"/></g>
+  <g fill="#cad9e8" opacity=".55"><path d="M145 112h3v3h-3zM287 42h3v3h-3zM530 139h3v3h-3zM735 56h3v3h-3zM902 124h3v3h-3zM1085 42h3v3h-3zM1140 200h3v3h-3zM42 225h3v3h-3zM340 280h3v3h-3zM690 216h3v3h-3z"/></g>
+  <g shape-rendering="crispEdges"><path fill="#f1dfb7" d="M1038 62h32v8h8v32h-8v8h-32v-8h-8V70h8Z"/><path fill="#15213a" d="M1054 58h22v8h8v24h-8v8h-22v-8h-8V66h8Z"/>
+  <path fill="#273e55" d="M0 300h70v-16h70v-18h80v18h100v20h80v-15h100v-25h80v20h80v20h80v-28h90v-18h80v24h100v-18h80v34h110v142H0Z"/>
+  <use href="#pine" x="55" y="242"/><use href="#pine" x="605" y="245"/><use href="#pine" x="1128" y="239"/><use href="#pine" x="1180" y="265"/>
+  <path fill="#93adbb" d="M0 359h80v-8h140v8h130v12h160v-8h140v-15h160v8h150v-8h140v12h100v80H0Z"/>
+  <path fill="#d7e3e7" d="M0 387h100v-8h160v8h150v-8h120v8h170v-8h150v-8h140v8h130v-8h80v69H0Z"/>
+  <!-- Cabin -->
+  <path fill="#644852" d="M747 262h172v102H747Z"/><path fill="#765459" d="M747 279h172v6H747Zm0 24h172v5H747Zm0 24h172v5H747Zm0 24h172v5H747Z"/>
+  <path fill="#523846" d="M874 204h20v55h-20Z"/><path fill="#d5e1e5" d="M870 200h28v8h-28Z"/>
+  <path fill="#a9bac5" opacity=".5" d="M878 181h8v10h-8Zm8-17h8v10h-8Zm-5-17h6v8h-6Z"/>
+  <path fill="#263044" d="M731 262h16v-16h16v-16h16v-16h16v-16h76v16h16v16h16v16h16v16h16v16H731Z"/>
+  <path fill="#e4ebeb" d="M723 262h16v-16h16v-16h16v-16h16v-16h16v-8h60v8h16v16h16v16h16v16h16v16h16v8h-32v-16h-16v-16h-16v-16h-16v-16h-60v16h-16v16h-16v16h-16v16h-32Z"/>
+  <path fill="#302c3b" d="M771 286h44v43h-44Zm72 15h37v63h-37Z"/><path fill="#f2c781" d="M777 292h32v31h-32Zm72 15h25v23h-25Z"/><path fill="#80574f" d="M791 291h5v33h-5Zm-15 13h34v5h-34Z"/><path fill="#e4c694" d="M868 343h4v4h-4Z"/>
+  <path fill="#f2ce91" d="M754 278h5v5h-5Zm27 0h5v5h-5Zm27 0h5v5h-5Zm27 0h5v5h-5Zm27 0h5v5h-5Zm27 0h5v5h-5Zm20 0h5v5h-5Z"/>
+  <!-- Christmas tree -->
+  <path fill="#715246" d="M1010 338h12v30h-12Z"/><path fill="#285b57" d="M1010 218h12v16h10v16h12v16h-10v8h20v16h12v16h-18v8h26v24H958v-24h26v-8h-18v-16h12v-16h20v-8h-10v-16h12v-16h10Z"/>
+  <path fill="#d3e1df" d="M1010 218h12v16h10v6h-32v-6h10Zm-22 48h56v6h-56Zm-22 40h100v6H966Z"/>
+  <path fill="#e9bf75" d="M1012 201h8v6h6v8h-6v6h-8v-6h-6v-8h6Z"/>
+  <path fill="#dbad70" d="M1000 252h6v6h-6Zm25 27h6v6h-6Zm-38 12h6v6h-6Zm51 30h6v6h-6Zm-32 3h6v6h-6Z"/>
+  <path fill="#b86b72" d="M1015 259h6v6h-6Zm-14 39h6v6h-6Zm-27 25h6v6h-6Z"/>
+  <path fill="#9d5662" d="M974 352h23v19h-23Z"/><path fill="#dec18c" d="M983 352h5v19h-5Z"/><path fill="#44726c" d="M1035 346h27v25h-27Z"/><path fill="#dec18c" d="M1046 346h5v25h-5Z"/>
+  <!-- Small cat -->
+  <path fill="#394252" d="M704 352h6v7h12v-7h6v25h-5v10h-19v-6h-8v-6h-6v-12h5v8h9Z"/><path fill="#e4c793" d="M710 365h3v3h-3Zm11 0h3v3h-3Z"/>
+  <path fill="#af6571" d="M705 376h23v4h-23Zm15 3h5v9h-5Z"/>
+  <path fill="#afc4ce" d="M850 380h17v4h-17Zm16 12h19v4h-19Zm19 13h22v4h-22Z"/>
+  </g>
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <text x="74" y="147" fill="#a8c0d1" font-size="13" letter-spacing="4">A QUIET WINTER NIGHT</text>
+    <text x="70" y="211" fill="#f1d7a4" font-size="54" font-weight="600">Hi, I'm Kevin.</text>
+    <text x="74" y="249" fill="#c3d0dc" font-size="19">A little curiosity. A little code. A warm winter.</text>
+    <text x="74" y="316" fill="#8eabba" font-size="12" letter-spacing="3">KEVIN5450 / WINTER EDITION</text>
+  </g>
+</svg>
