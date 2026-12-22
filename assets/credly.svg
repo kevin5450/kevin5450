@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Credly digital credential">
+  <circle cx="16" cy="16" r="15" fill="#153B52"/>
+  <path d="M16 4 26 10v12l-10 6L6 22V10z" fill="none" stroke="#53E0CF" stroke-width="2"/>
+  <circle cx="16" cy="16" r="5" fill="#53E0CF"/>
+  <path d="M16 1v6m0 18v6M1 16h6m18 0h6M5.4 5.4l4.2 4.2m12.8 12.8 4.2 4.2m0-21.2-4.2 4.2M9.6 22.4l-4.2 4.2" stroke="#A8F2E5" stroke-width="1.3"/>
+</svg>
