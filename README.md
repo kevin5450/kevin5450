@@ -1,6 +1,6 @@
 # 봉지훈 Jihoon Bong · Solutions Architect
 
-<a href="blog/README.md">기술 노트</a> &nbsp; / &nbsp; <a href="https://www.credly.com/badges/4a1cc8ec-283b-415a-a5dd-19e48a6378ea/public_url">Credly · SAA</a> &nbsp; / &nbsp; <a href="https://www.credly.com/badges/78964684-92bd-4bc1-a31b-4834a3a39a35/public_url">Credly · MLA</a>
+[LinkedIn](https://www.linkedin.com/in/%EC%A7%80%ED%9B%88-%EB%B4%89-050781348/) &nbsp; / &nbsp; [Credly](https://www.credly.com/users/jihoon-bong) &nbsp; / &nbsp; [기술 노트](blog/README.md)
 
 AWS 기반 시스템을 설계합니다. 요즘은 Amazon Bedrock에서 두 가지 질문을 중심으로 멀티 LLM 아키텍처를 공부하고 있습니다. 업무에 따라 어떤 모델을 선택할까? 팀마다 쓸 수 있는 모델과 예산을 어떻게 관리할까?
 
@@ -24,6 +24,8 @@ AWS 기반 시스템을 설계합니다. 요즘은 Amazon Bedrock에서 두 가�
 | 12.16 | Data Engineer | Associate |
 
 </details>
+
+**AWS Partner** · [Forward Deployed Engineer (FDE) – Advanced](https://www.credly.com/badges/cd426a18-25a9-4908-9c3e-df940092aa90/public_url)
 
 ## Selected Projects
 
