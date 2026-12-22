@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="300" viewBox="0 0 1120 300">
+<defs>
+ <linearGradient id="base"><stop stop-color="#f0f7ff"/><stop offset="1" stop-color="#c8e7f3"/></linearGradient>
+ <linearGradient id="edge"><stop stop-color="#22617d"/><stop offset=".5" stop-color="#0d3758"/><stop offset=".501" stop-color="#15304d"/><stop offset="1" stop-color="#1d5265"/></linearGradient>
+ <linearGradient id="slab" x2=".35" y2="1"><stop stop-color="#133753"/><stop offset="1" stop-color="#257699"/></linearGradient>
+ <linearGradient id="top" x2=".35" y2="1"><stop stop-color="#e0fff7"/><stop offset="1" stop-color="#41dcc3"/></linearGradient>
+ <pattern id="grid" width="72" height="36" patternUnits="userSpaceOnUse"><path d="M0 0L72 36M0 36L72 0" stroke="#4884a2" stroke-opacity=".15" fill="none"/></pattern>
+ <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".4" stop-color="white"/></linearGradient>
+ <mask id="m"><rect x="490" width="630" height="300" fill="url(#fade)"/></mask>
+ <clipPath id="c"><rect width="1120" height="300" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect width="1120" height="300" fill="url(#base)"/>
+<rect x="490" width="630" height="300" fill="url(#grid)" mask="url(#m)"/>
+<g fill="none" stroke="#258682" stroke-width="1.65"><path d="M582 202l108-54 147 73m-193 46 103-51 135 67 173-86 70 35M710 72l45 22 155-77 137 68 109-54M953 124l146 73"/><path stroke-dasharray="4 6" d="M595 94l163 81M954 260l98 49M876 61V0"/></g>
+<g fill="#e9953c" stroke="#e9953c" stroke-opacity=".18" stroke-width="11"><circle cx="690" cy="148" r="5"/><circle cx="1047" cy="85" r="5"/><circle cx="1055" cy="197" r="5"/><circle cx="747" cy="216" r="4"/></g>
+<g transform="translate(876 195)">
+<path d="M-114 0 L0 -56 114 0V11L0 68 -114 11Z" fill="url(#edge)" stroke="#55b9cb"/>
+<path d="M-114 0 L0 -56 114 0 0 57Z" fill="url(#slab)" stroke="#80e5e5" stroke-width="1.5"/>
+<path d="M-89 0 L0 -44 89 0 0 44Z" fill="none" stroke="#bcffff" opacity=".48"/>
+<path d="M-97 13l6 3m5 2 6 3m5 2 6 3" stroke="#ffe09f" stroke-width="3"/>
+</g>
+<g transform="translate(876 144)">
+<path d="M-114 0 L0 -56 114 0V11L0 68 -114 11Z" fill="url(#edge)" stroke="#55b9cb"/>
+<path d="M-114 0 L0 -56 114 0 0 57Z" fill="url(#slab)" stroke="#80e5e5" stroke-width="1.5"/>
+<path d="M-89 0 L0 -44 89 0 0 44Z" fill="none" stroke="#bcffff" opacity=".48"/>
+<path d="M-97 13l6 3m5 2 6 3m5 2 6 3" stroke="#ffe09f" stroke-width="3"/>
+</g>
+<g transform="translate(876 93)">
+<path d="M-114 0 L0 -56 114 0V11L0 68 -114 11Z" fill="url(#edge)" stroke="#55b9cb"/>
+<path d="M-114 0 L0 -56 114 0 0 57Z" fill="url(#top)" stroke="#80e5e5" stroke-width="1.5"/>
+<path d="M-89 0 L0 -44 89 0 0 44Z" fill="none" stroke="#bcffff" opacity=".48"/>
+<path d="M-97 13l6 3m5 2 6 3m5 2 6 3" stroke="#ffe09f" stroke-width="3"/>
+<g transform="matrix(1 .49 -1 .49 0 0)" fill="#143546"><rect x="-23" y="-23" width="46" height="46" rx="6"/><rect x="-14" y="-14" width="28" height="28" rx="3" fill="#67f0ce"/><path d="M-13 -30v12 M0 -30v12 M13 -30v12 M-13 30v-12 M0 30v-12 M13 30v-12 M-30 -13h12 M-30 0h12 M-30 13h12 M30 -13h-12 M30 0h-12 M30 13h-12" stroke="#143546" stroke-width="5"/></g></g>
+<g font-family="Segoe UI, Arial, sans-serif">
+<path d="M56 56h34" stroke="#11857c" stroke-width="4"/>
+<text x="107" y="62" fill="#11655e" font-size="18" font-weight="600" letter-spacing="3">KEVIN5450</text>
+<text x="51" y="150" fill="#0a243e" font-size="66" font-weight="700" letter-spacing="-2.6">Solutions Architect</text>
+<text x="55" y="200" fill="#2d516f" font-size="26">AWS infrastructure, data and generative AI</text>
+<g font-family="Consolas, monospace" font-size="16" letter-spacing="2" fill="#11655e"><text x="56" y="255">SAA   /   MLA   /   AIP   /   DEA</text></g>
+</g></g></svg>
