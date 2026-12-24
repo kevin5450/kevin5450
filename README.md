@@ -81,74 +81,51 @@ AWS 기반 시스템을 설계합니다. 인프라를 직접 구성하며 내린
 
 ## Architecture & Engineering
 
+프로젝트를 펼치면 요청 흐름과 설계 결정을 볼 수 있습니다. 그림을 내려받아 [draw.io](https://app.diagrams.net/)에서 열면 도형과 연결선을 편집할 수 있습니다.
+
 <details>
-<summary>AWS Architecture Labs</summary>
+<summary>AWS Architecture Labs · ECS 배포와 요청 경로</summary>
 
-ECS에서 컨테이너를 배포하는 흐름과 사용자의 HTTP 요청이 도달하는 경로를 구분했다.
+![ECR의 이미지로 ECS 태스크를 시작하는 과정과 ALB에서 대상 그룹을 거쳐 컨테이너에 도달하는 요청](assets/ecs.drawio.svg)
 
-```mermaid
-flowchart LR
-  B[Docker build] -->|Push| R[(Amazon ECR)]
-  R -->|Image| T[ECS task]
-  D[Task definition] --> S[ECS service] --> T
-  C[Client] --> A[ALB] -->|Target group| T
-```
+태스크가 시작되지 않으면 이미지 URI와 실행 역할을 확인합니다. 실행 중인 태스크에 요청이 도달하지 않으면 대상 그룹의 상태 검사와 ALB에서 태스크로 향하는 보안 그룹 규칙을 확인합니다.
 
-태스크가 시작되지 않을 때는 먼저 이미지 참조와 실행 역할을 확인한다. 태스크가 실행 중인데 요청이 실패하면 대상 그룹의 상태 검사와 ALB에서 태스크로 향하는 보안 그룹 규칙을 살펴본다.
+[ECS 실습 문서](https://github.com/kevin5450/AWS-SAA/tree/main/labs/ecs-cats-dogs) · [도식 원본](assets/ecs.drawio.svg)
 
 </details>
 
 <details>
-<summary>AI-DLC</summary>
+<summary>AI-DLC · 단계 선택과 승인, 재작업</summary>
 
-Kiro CLI에서 각 단계의 결과물을 사람이 검토한다. 아래는 한 단계에서 다음 단계로 넘어가는 과정을 나타낸다.
+![초기화에서 운영까지의 단계와 작업 지시, 전문 역할 배정, 산출물 검토, 승인 및 수정 과정](assets/ai-dlc.drawio.svg)
 
-```mermaid
-flowchart LR
-  A[Stage] --> B[Deliverable] --> C{Approval}
-  C -->|Revise| A
-  C -->|Approved| D[Next stage]
-```
+엔진이 다음 작업을 결정하면 Conductor가 직접 수행하거나 전문 에이전트에 위임합니다. 여러 역할이 협업하는 경우 주 담당자가 결과물을 정리합니다. 기본 승인 흐름에서 사용자가 수정을 요청하면 해당 작업을 다시 진행합니다.
 
-아이디어, 착수, 구현, 운영 순으로 진행한다. 검토 시점에는 결과물을 승인하거나 범위와 방향을 조정할 수 있다.
+구현 단계에서는 작업 단위의 의존 관계와 실행 설정에 따라 병렬 처리 여부가 달라집니다. 그림의 상단은 선택 가능한 작업을, 가운데는 한 단계 안의 반복을 보여줍니다.
+
+[단계 정의](https://github.com/kevin5450/AI-DLC/tree/main/.kiro/aidlc-common/stages) · [구현 프로토콜](https://github.com/kevin5450/AI-DLC/blob/main/.kiro/aidlc-common/protocols/stage-protocol-construction.md) · [도식 원본](assets/ai-dlc.drawio.svg)
 
 </details>
 
 <details>
-<summary>AI DevOps Gateway</summary>
+<summary>AI DevOps Gateway · 센서 저장과 이상 상태 조회</summary>
 
-숲의 센서 데이터를 받아 장비별 최신 측정값과 온습도 이상 여부를 제공하는 API의 논리적 흐름이다.
+![세 가지 센서 API, Spring 프로필별 저장소 선택, 최신값의 온습도 평가](assets/gateway.drawio.svg)
 
-```mermaid
-flowchart LR
-  S[Sensor data] --> G[Spring Boot gateway]
-  G --> L[Latest reading by device]
-  G --> A[Temperature and humidity alerts]
-  L --> Q[Query API]
-  A --> Q
-```
+최신값은 측정 시각을 기준으로 정합니다. 기본 설정은 장비별 최신값만 메모리에 유지하고, mongo 프로필은 MongoDB에서 측정 시각 내림차순으로 첫 문서를 조회합니다. 이상 상태 요청이 들어올 때 최신값에 임계값 정책을 적용합니다.
 
-측정값과 이상 상태를 구분하면 장비의 최근 기록과 확인이 필요한 장비를 각각 조회할 수 있다. Kafka 로그 처리와 Redis 캐시는 확장 계획에 포함돼 있다.
+[센서 처리 구현](https://github.com/kevin5450/ai-devops-gateway-platform/tree/main/apps/gateway-service/src/main/java/com/aidevops/gateway) · [도식 원본](assets/gateway.drawio.svg)
 
 </details>
 
 <details>
-<summary>CAN Message Validator</summary>
+<summary>CAN Message Validator · 단건과 일괄 검증</summary>
 
-샘플 프레임을 필드로 나누고 각 검증 규칙의 결과를 응답에 담는다.
+![CAN 프레임 파싱, 네 가지 검증 규칙, 단건 HTTP 오류와 일괄 처리의 항목별 오류](assets/can.drawio.svg)
 
-```mermaid
-flowchart LR
-  F[Raw frame] --> P[Parse fields]
-  P --> I[CAN ID range]
-  P --> D[DLC range]
-  P --> M[Data length vs DLC]
-  I --> V[Validation report]
-  D --> V
-  M --> V
-```
+DLC가 8인데 데이터가 7바이트이면 파싱은 성공해도 길이 일치 규칙에서 실패합니다. 반면 DLC를 정수로 읽을 수 없으면 단건 요청은 HTTP 400을 반환합니다. 일괄 요청은 그 항목의 오류를 기록한 뒤 다음 프레임을 검사합니다. 입력 목록 자체가 비어 있으면 요청 전체를 거부합니다.
 
-예를 들어 DLC가 8인데 데이터가 7바이트라면 DLC 값의 범위 검사는 통과해도 길이 일치 검사에서 실패한다. 이 차이를 규칙별 결과로 확인할 수 있다.
+[검증 서비스](https://github.com/kevin5450/can-message-validator/blob/main/src/main/java/com/example/canvalidator/service/CanVerificationService.java) · [도식 원본](assets/can.drawio.svg)
 
 </details>
 
