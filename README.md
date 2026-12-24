@@ -2,7 +2,15 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-프로필-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/%EC%A7%80%ED%9B%88-%EB%B4%89-050781348/) [![Credly](https://img.shields.io/badge/Credly-배지-153B52?style=flat-square&logo=credly&logoColor=white)](https://www.credly.com/users/jihoon-bong) [About Me](https://app.notion.com/p/About-me-43ef2a540e098096a3bac81b2ae0b2f7)
 
-AWS 기반 시스템을 설계합니다. 요즘은 Amazon Bedrock에서 두 가지 질문을 중심으로 멀티 LLM 아키텍처를 공부하고 있습니다. 업무에 따라 어떤 모델을 선택할까? 팀마다 쓸 수 있는 모델과 예산을 어떻게 관리할까?
+AWS 기반 시스템을 설계합니다. 인프라를 직접 구성하며 내린 설계 결정과 문제 해결 과정을 기록합니다.
+
+## Current Focus
+
+지금은 세 가지 질문을 중심으로 공부하고 있습니다.
+
+- **Amazon Bedrock** — 여러 모델의 응답 품질과 비용을 어떻게 비교하고, 팀별로 모델 접근 권한과 예산을 어떻게 관리할까?
+- **AgentCore · Strands Agents** — 여러 에이전트가 작업을 나눌 때 어떤 순서로 실행하고, 각 에이전트가 호출할 수 있는 도구를 어떻게 제한할까?
+- **Python · AWS 자동화** — 매번 콘솔에서 확인하는 AWS 리소스 상태를 파이썬으로 조회하고 정리하려면 어떻게 시작할까?
 
 <!-- credentials:start -->
 
