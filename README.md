@@ -32,6 +32,7 @@ AWS 기반 시스템을 설계합니다. 요즘은 Amazon Bedrock에서 두 가�
 
 | 취득일 | 공개 배지 |
 | --- | --- |
+| 2026-12-21 | [AWS Partner: Forward Deployed Engineer (FDE) - Advanced](https://www.credly.com/badges/cd426a18-25a9-4908-9c3e-df940092aa90/public_url) |
 | 2026-12-21 | [AWS Agentic AI Demonstrated](https://www.credly.com/badges/fe69b09d-7968-4526-a72a-81cf99b365b3/public_url) |
 | 2026-12-12 | [AWS Data Streaming Demonstrated](https://www.credly.com/badges/506aced8-b971-4e9c-b787-2e73e119ab81/public_url) |
 | 2026-12-11 | [AWS Securing Agent Identities Demonstrated](https://www.credly.com/badges/94505be5-bcd3-498f-9ee0-d7cecd6800fe/public_url) |
@@ -39,7 +40,6 @@ AWS 기반 시스템을 설계합니다. 요즘은 Amazon Bedrock에서 두 가�
 | 2026-11-26 | [AWS Partner: Forward Deployed Engineer (FDE) - Validated](https://www.credly.com/badges/447bb5ad-20da-429c-96ca-9c8f8f23fe38/public_url) |
 | 2026-11-23 | [AWS Databases for Agentic AI Demonstrated](https://www.credly.com/badges/e50577fe-00e1-4702-bda7-2e91e72db8d9/public_url) |
 | 2026-11-07 | [AWS Data Lakehouse Demonstrated](https://www.credly.com/badges/ebbc99b1-b398-40d7-a727-7cfbbacc6d34/public_url) |
-| 2026-12-21 | [AWS Partner: Forward Deployed Engineer (FDE) - Advanced](https://www.credly.com/badges/cd426a18-25a9-4908-9c3e-df940092aa90/public_url) |
 
 </details>
 

@@ -20,7 +20,9 @@ export function render(text,badges,asOf=today) {
   const active=badges.filter(b=>!b.expires||b.expires>=asOf)
   const certs=active.filter(b=>b.kind==='cert').sort(newestFirst)
   const others=active.filter(b=>b.kind!=='cert')
-    .sort((a,b)=>Number(isFdeAdvanced(a))-Number(isFdeAdvanced(b))||newestFirst(a,b))
+    .sort((a,b)=>b.issued.localeCompare(a.issued)
+      ||Number(isFdeAdvanced(b))-Number(isFdeAdvanced(a))
+      ||a.name.localeCompare(b.name,'en'))
   const lines=[start,'','## AWS Certifications','']
   if(certs.length){
     lines.push('<p align="center">',...certs.map(badge),'</p>','',
