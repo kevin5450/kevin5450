@@ -62,8 +62,10 @@ $articles = foreach ($file in $files) {
     [PSCustomObject]@{ When=$stamp; Path=$path; Line="- $day · [$title]($($study.html_url)/blob/$($study.default_branch)/$path)" }
 }
 $sorted = @($articles | Sort-Object @{Expression='When';Descending=$true},Path)
-$notes = @($sorted | Select-Object -First 3 -ExpandProperty Line)
-$index = @('# AWS 기술 노트','','문서별 마지막 커밋 날짜를 한국 시간으로 표시합니다.')
+$notes = @($sorted | Select-Object -First 5 -ExpandProperty Line)
+$labs = @($sorted | Where-Object Path -Like 'labs/*').Count
+$summary = "실습 ${labs}편 · 기술 노트 $($sorted.Count - $labs)편"
+$index = @('# AWS 기술 노트','',$summary,'','문서별 마지막 커밋 날짜를 한국 시간으로 표시합니다.')
 foreach ($section in 'labs','notes','extras') {
     $lines = @($sorted | Where-Object Path -Like "$section/*" | Select-Object -ExpandProperty Line)
     if ($lines) { $index += @('',"## $($section.ToUpperInvariant())",'') + $lines }
@@ -86,7 +88,7 @@ if ($env:BLOG_RSS) {
     $index += @('','## Blog','') + @($posts | Select-Object -First 10)
 }
 $profile = Get-Content -Raw -Encoding UTF8 README.md
-$profile = Set-Section $profile notes $notes
+$profile = Set-Section $profile notes (@($summary,'') + $notes)
 $profile = Set-Section $profile activity (@('| 최근 푸시 (KST) | 공개 프로젝트 | 주요 언어 |','| --- | --- | --- |') + $activity)
 [void][IO.Directory]::CreateDirectory((Join-Path (Get-Location).Path 'blog'))
 Write-ProfileFile 'blog/README.md' ($index -join "`n")

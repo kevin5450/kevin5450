@@ -79,12 +79,89 @@ AWS 기반 시스템을 설계합니다. 인프라를 직접 구성하며 내린
 </tr>
 </table>
 
+## Architecture & Engineering
+
+<details>
+<summary>AWS Architecture Labs</summary>
+
+ECS에서 컨테이너를 배포하는 흐름과 사용자의 HTTP 요청이 도달하는 경로를 구분했다.
+
+```mermaid
+flowchart LR
+  B[Docker build] -->|Push| R[(Amazon ECR)]
+  R -->|Image| T[ECS task]
+  D[Task definition] --> S[ECS service] --> T
+  C[Client] --> A[ALB] -->|Target group| T
+```
+
+태스크가 시작되지 않을 때는 먼저 이미지 참조와 실행 역할을 확인한다. 태스크가 실행 중인데 요청이 실패하면 대상 그룹의 상태 검사와 ALB에서 태스크로 향하는 보안 그룹 규칙을 살펴본다.
+
+</details>
+
+<details>
+<summary>AI-DLC</summary>
+
+Kiro CLI에서 각 단계의 결과물을 사람이 검토한다. 아래는 한 단계에서 다음 단계로 넘어가는 과정을 나타낸다.
+
+```mermaid
+flowchart LR
+  A[Stage] --> B[Deliverable] --> C{Approval}
+  C -->|Revise| A
+  C -->|Approved| D[Next stage]
+```
+
+아이디어, 착수, 구현, 운영 순으로 진행한다. 검토 시점에는 결과물을 승인하거나 범위와 방향을 조정할 수 있다.
+
+</details>
+
+<details>
+<summary>AI DevOps Gateway</summary>
+
+숲의 센서 데이터를 받아 장비별 최신 측정값과 온습도 이상 여부를 제공하는 API의 논리적 흐름이다.
+
+```mermaid
+flowchart LR
+  S[Sensor data] --> G[Spring Boot gateway]
+  G --> L[Latest reading by device]
+  G --> A[Temperature and humidity alerts]
+  L --> Q[Query API]
+  A --> Q
+```
+
+측정값과 이상 상태를 구분하면 장비의 최근 기록과 확인이 필요한 장비를 각각 조회할 수 있다. Kafka 로그 처리와 Redis 캐시는 확장 계획에 포함돼 있다.
+
+</details>
+
+<details>
+<summary>CAN Message Validator</summary>
+
+샘플 프레임을 필드로 나누고 각 검증 규칙의 결과를 응답에 담는다.
+
+```mermaid
+flowchart LR
+  F[Raw frame] --> P[Parse fields]
+  P --> I[CAN ID range]
+  P --> D[DLC range]
+  P --> M[Data length vs DLC]
+  I --> V[Validation report]
+  D --> V
+  M --> V
+```
+
+예를 들어 DLC가 8인데 데이터가 7바이트라면 DLC 값의 범위 검사는 통과해도 길이 일치 검사에서 실패한다. 이 차이를 규칙별 결과로 확인할 수 있다.
+
+</details>
+
 ## Technical Notes
 
 <!-- notes:start -->
+실습 3편 · 기술 노트 11편
+
 - 2026.09.22 · [Agentic AI 학습 노트](https://github.com/kevin5450/AWS-SAA/blob/main/extras/agentic-ai/README.md)
 - 2026.09.22 · [AWS Client VPN 연결 실습](https://github.com/kevin5450/AWS-SAA/blob/main/labs/client-vpn/README.md)
 - 2026.09.22 · [ECS로 Cats & Dogs 애플리케이션 배포하기](https://github.com/kevin5450/AWS-SAA/blob/main/labs/ecs-cats-dogs/README.md)
+- 2026.09.22 · [VPC에 3계층 네트워크 구성하기](https://github.com/kevin5450/AWS-SAA/blob/main/labs/vpc-3tier/README.md)
+- 2026.09.22 · [온프레미스와 AWS 네트워크 연결](https://github.com/kevin5450/AWS-SAA/blob/main/notes/09-hybrid-networking.md)
 <!-- notes:end -->
 
 [기술 노트 전체 보기](blog/README.md)
