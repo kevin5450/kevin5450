@@ -12,20 +12,21 @@ function badge(b) {
   const src=file && (b.name.endsWith('Associate') || file==='aip')?'assets/'+file+'.png':b.image
   return '  <a href="'+link(b)+'"><img width="21%" src="'+src+'" alt="'+b.name+'"></a>'
 }
+const newestFirst=(a,b)=>b.issued.localeCompare(a.issued)||a.name.localeCompare(b.name,'en')
+const isFdeAdvanced=b=>/\bFDE\)?\s*[-–—]?\s*Advanced$/i.test(b.name)
 export function render(text,badges,asOf=today) {
   const a=text.indexOf(start), z=text.indexOf(end)
   assert(a>=0 && z>a && a===text.lastIndexOf(start) && z===text.lastIndexOf(end))
   const active=badges.filter(b=>!b.expires||b.expires>=asOf)
-  const certs=active.filter(b=>b.kind==='cert')
+  const certs=active.filter(b=>b.kind==='cert').sort(newestFirst)
   const others=active.filter(b=>b.kind!=='cert')
+    .sort((a,b)=>Number(isFdeAdvanced(a))-Number(isFdeAdvanced(b))||newestFirst(a,b))
   const lines=[start,'','## AWS Certifications','']
   if(certs.length){
-    const rank=b=>b.name.endsWith('Professional')?0:1
-    const ordered=[...certs].sort((a,b)=>rank(a)-rank(b)||a.issued.localeCompare(b.issued))
-    lines.push('<p align="center">',...ordered.map(badge),'</p>','',
+    lines.push('<p align="center">',...certs.map(badge),'</p>','',
       '<details>','<summary>자격증 취득 타임라인 · '+certs.length+'개</summary>','',
       '| 취득일 | 자격증 | 등급 |','| --- | --- | --- |')
-    for(const b of [...certs].reverse()){
+    for(const b of certs){
       const level=b.name.match(/ [–-] (Professional|Associate|Specialty|Foundational)$/)?.[1]||'AWS'
       lines.push('| '+b.issued+' | ['+title(b)+']('+link(b)+') | '+level+' |')
     }

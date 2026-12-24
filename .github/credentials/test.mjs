@@ -29,3 +29,17 @@ test('repeat sync and expiry preserve surrounding profile',()=>{
   assert.ok(!render(rendered,badges,'2027-01-02').includes(badge.id))
   assert.throws(()=>render('no markers',badges))
 })
+test('images and timeline show newest first, FDE Advanced closes the badge list',()=>{
+  const md='<!-- credentials:start --><!-- credentials:end -->'
+  const entries=[
+    {...badges[0],id:'old',name:'AWS Certified Earlier - Professional'},
+    {...badges[0],id:'advanced',kind:'partner',issued:'2026-12-21',name:'AWS Partner: Forward Deployed Engineer (FDE) - Advanced'},
+    {...badges[0],id:'validated',kind:'partner',issued:'2026-11-26',name:'FDE - Validated'},
+    {...badges[0],id:'new',issued:'2026-12-16'},
+    {...badges[0],id:'ai',kind:'other',issued:'2026-12-21',name:'AWS Agentic AI Demonstrated'}
+  ]
+  const output=render(md,entries,'2026-12-24')
+  assert.deepEqual([...output.matchAll(/badges\/(\w+)\/public_url/g)].map(m=>m[1]),
+    ['new','old','new','old','ai','validated','advanced'])
+  assert.equal(render(output,[...entries].reverse(),'2026-12-24'),output)
+})
