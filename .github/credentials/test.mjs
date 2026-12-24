@@ -40,7 +40,9 @@ test('newest first, with FDE Advanced leading badges issued on the same day',()=
   ]
   const output=render(md,entries,'2026-12-24')
   assert.deepEqual([...output.matchAll(/badges\/(\w+)\/public_url/g)].map(m=>m[1]),
-    ['new','old','new','old','advanced','ai','validated'])
+    ['new','old','new','old','advanced','ai','validated','advanced','ai','validated'])
+  assert.deepEqual([...output.matchAll(/<img width="([0-9]+%)"/g)].map(m=>m[1]),
+    ['10%','10%','8%','8%','8%'])
   const later={...entries[4],id:'later',issued:'2026-12-22'}
   const updated=render(output,[...entries,later],'2026-12-24')
   assert.ok(updated.indexOf('/later/') < updated.indexOf('/advanced/'))

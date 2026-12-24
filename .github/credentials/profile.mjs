@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict'
+import {existsSync} from 'node:fs'
 import {link,read,write,today} from './credly.mjs'
 
 const known = new Map([
@@ -9,8 +10,11 @@ const start='<!-- credentials:start -->', end='<!-- credentials:end -->'
 const title=b=>b.name.replace(/^AWS Certified /,'').replace(/ [–-] (Professional|Associate|Specialty|Foundational)$/,'')
 function badge(b) {
   const file=known.get(title(b))
-  const src=file && (b.name.endsWith('Associate') || file==='aip')?'assets/'+file+'.png':b.image
-  return '  <a href="'+link(b)+'"><img width="21%" src="'+src+'" alt="'+b.name+'"></a>'
+  const cached='assets/'+new URL(b.image).pathname.split('/')[2]+'.png'
+  const src=file && (b.name.endsWith('Associate') || file==='aip')?'assets/'+file+'.png':
+    existsSync(cached)?cached:b.image
+  const width=b.kind==='cert'?'10%':'8%'
+  return '  <a href="'+link(b)+'"><img width="'+width+'" src="'+src+'" alt="'+b.name+'"></a>'
 }
 const newestFirst=(a,b)=>b.issued.localeCompare(a.issued)||a.name.localeCompare(b.name,'en')
 const isFdeAdvanced=b=>/\bFDE\)?\s*[-–—]?\s*Advanced$/i.test(b.name)
@@ -35,7 +39,9 @@ export function render(text,badges,asOf=today) {
     lines.push('','</details>','')
   } else lines.push('현재 공개된 유효 AWS 자격증이 없습니다.','')
   if(others.length){
-    lines.push('<details>','<summary>파트너 및 학습 배지 · '+others.length+'개</summary>','',
+    lines.push('## AWS Partner & Learning Badges','',
+      '<p align="center">',...others.map(badge),'</p>','',
+      '<details>','<summary>파트너 및 학습 배지 · '+others.length+'개</summary>','',
       '| 취득일 | 공개 배지 |','| --- | --- |')
     for(const b of others) lines.push('| '+b.issued+' | ['+b.name+']('+link(b)+') |')
     lines.push('','</details>','')

@@ -9,10 +9,10 @@ AWS 기반 시스템을 설계합니다. 요즘은 Amazon Bedrock에서 두 가�
 ## AWS Certifications
 
 <p align="center">
-  <a href="https://www.credly.com/badges/0a731e0f-f565-422a-b896-d3b10a47ab6e/public_url"><img width="21%" src="assets/dea.png" alt="AWS Certified Data Engineer – Associate"></a>
-  <a href="https://www.credly.com/badges/8a581325-065b-46d6-b71f-973e95bf5234/public_url"><img width="21%" src="assets/aip.png" alt="AWS Certified Generative AI Developer - Professional"></a>
-  <a href="https://www.credly.com/badges/bdfc52c5-6c6c-401c-971d-26ad5966b2bf/public_url"><img width="21%" src="assets/mla.png" alt="AWS Certified Machine Learning Engineer – Associate"></a>
-  <a href="https://www.credly.com/badges/4a1cc8ec-283b-415a-a5dd-19e48a6378ea/public_url"><img width="21%" src="assets/saa.png" alt="AWS Certified Solutions Architect – Associate"></a>
+  <a href="https://www.credly.com/badges/0a731e0f-f565-422a-b896-d3b10a47ab6e/public_url"><img width="10%" src="assets/dea.png" alt="AWS Certified Data Engineer – Associate"></a>
+  <a href="https://www.credly.com/badges/8a581325-065b-46d6-b71f-973e95bf5234/public_url"><img width="10%" src="assets/aip.png" alt="AWS Certified Generative AI Developer - Professional"></a>
+  <a href="https://www.credly.com/badges/bdfc52c5-6c6c-401c-971d-26ad5966b2bf/public_url"><img width="10%" src="assets/mla.png" alt="AWS Certified Machine Learning Engineer – Associate"></a>
+  <a href="https://www.credly.com/badges/4a1cc8ec-283b-415a-a5dd-19e48a6378ea/public_url"><img width="10%" src="assets/saa.png" alt="AWS Certified Solutions Architect – Associate"></a>
 </p>
 
 <details>
@@ -26,6 +26,19 @@ AWS 기반 시스템을 설계합니다. 요즘은 Amazon Bedrock에서 두 가�
 | 2026-09-21 | [Solutions Architect](https://www.credly.com/badges/4a1cc8ec-283b-415a-a5dd-19e48a6378ea/public_url) | Associate |
 
 </details>
+
+## AWS Partner & Learning Badges
+
+<p align="center">
+  <a href="https://www.credly.com/badges/cd426a18-25a9-4908-9c3e-df940092aa90/public_url"><img width="8%" src="assets/4dc294f5-c8b8-4ff6-b853-0e6134f5e7ee.png" alt="AWS Partner: Forward Deployed Engineer (FDE) - Advanced"></a>
+  <a href="https://www.credly.com/badges/fe69b09d-7968-4526-a72a-81cf99b365b3/public_url"><img width="8%" src="assets/6f40bf38-1725-40d8-99a2-f6bb1bafec0e.png" alt="AWS Agentic AI Demonstrated"></a>
+  <a href="https://www.credly.com/badges/506aced8-b971-4e9c-b787-2e73e119ab81/public_url"><img width="8%" src="assets/6c76e6fe-d95c-46b1-a824-1effb29d2ae9.png" alt="AWS Data Streaming Demonstrated"></a>
+  <a href="https://www.credly.com/badges/94505be5-bcd3-498f-9ee0-d7cecd6800fe/public_url"><img width="8%" src="assets/d5137ca1-d9a1-4afb-b0da-82711fcb16e9.png" alt="AWS Securing Agent Identities Demonstrated"></a>
+  <a href="https://www.credly.com/badges/8370f10c-faca-4909-930a-bbf1e9046cf5/public_url"><img width="8%" src="assets/88bc39e8-87f2-4e4b-8013-624d29e00e78.png" alt="AWS Partner: Agentic AI Technical Learning Plan Assessment - Training Badge"></a>
+  <a href="https://www.credly.com/badges/447bb5ad-20da-429c-96ca-9c8f8f23fe38/public_url"><img width="8%" src="assets/1e9b7606-d621-4dc6-b85c-752e9cdc3a28.png" alt="AWS Partner: Forward Deployed Engineer (FDE) - Validated"></a>
+  <a href="https://www.credly.com/badges/e50577fe-00e1-4702-bda7-2e91e72db8d9/public_url"><img width="8%" src="assets/0376ad65-85fc-48a3-ac47-f4f74a19c929.png" alt="AWS Databases for Agentic AI Demonstrated"></a>
+  <a href="https://www.credly.com/badges/ebbc99b1-b398-40d7-a727-7cfbbacc6d34/public_url"><img width="8%" src="assets/505b2a51-5e9c-4587-a632-cfa238fc0db3.png" alt="AWS Data Lakehouse Demonstrated"></a>
+</p>
 
 <details>
 <summary>파트너 및 학습 배지 · 8개</summary>
