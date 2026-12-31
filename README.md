@@ -97,6 +97,7 @@ AWS에 애플리케이션을 배포하고, 문제가 생겼을 때 요청이 어
 ## AWS Partner & Learning Badges
 
 <p align="center">
+  <a href="https://www.credly.com/badges/5247a983-3808-478c-ba40-0958ddd48392/public_url"><img width="8%" src="https://images.credly.com/images/8f006312-3154-45bf-a845-4a043641e83c/blob" alt="AWS Partner: Technical Accredited - Training Badge"></a>
   <a href="https://www.credly.com/badges/cd426a18-25a9-4908-9c3e-df940092aa90/public_url"><img width="8%" src="assets/4dc294f5-c8b8-4ff6-b853-0e6134f5e7ee.png" alt="AWS Partner: Forward Deployed Engineer (FDE) - Advanced"></a>
   <a href="https://www.credly.com/badges/fe69b09d-7968-4526-a72a-81cf99b365b3/public_url"><img width="8%" src="assets/6f40bf38-1725-40d8-99a2-f6bb1bafec0e.png" alt="AWS Agentic AI Demonstrated"></a>
   <a href="https://www.credly.com/badges/506aced8-b971-4e9c-b787-2e73e119ab81/public_url"><img width="8%" src="assets/6c76e6fe-d95c-46b1-a824-1effb29d2ae9.png" alt="AWS Data Streaming Demonstrated"></a>
@@ -108,10 +109,11 @@ AWS에 애플리케이션을 배포하고, 문제가 생겼을 때 요청이 어
 </p>
 
 <details>
-<summary>파트너 및 학습 배지 · 8개</summary>
+<summary>파트너 및 학습 배지 · 9개</summary>
 
 | 취득일 | 공개 배지 |
 | --- | --- |
+| 2026-12-31 | [AWS Partner: Technical Accredited - Training Badge](https://www.credly.com/badges/5247a983-3808-478c-ba40-0958ddd48392/public_url) |
 | 2026-12-21 | [AWS Partner: Forward Deployed Engineer (FDE) - Advanced](https://www.credly.com/badges/cd426a18-25a9-4908-9c3e-df940092aa90/public_url) |
 | 2026-12-21 | [AWS Agentic AI Demonstrated](https://www.credly.com/badges/fe69b09d-7968-4526-a72a-81cf99b365b3/public_url) |
 | 2026-12-12 | [AWS Data Streaming Demonstrated](https://www.credly.com/badges/506aced8-b971-4e9c-b787-2e73e119ab81/public_url) |
